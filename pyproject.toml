@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meowquest"
+version = "0.1.0"
+description = "HTTP requests with cats corresponding to status codes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+
+authors = [
+    { name = "AndPan3" }
+]
+
+dependencies = [
+    "requests"
+]
+
+keywords = [
+    "http",
+    "requests",
+    "cats",
+    "kaomoji",
+    "meow"
+]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Internet :: WWW/HTTP"
+]
+
+[project.urls]
+Homepage = "https://github.com/AndPan3/meowquest"
+Repository = "https://github.com/AndPan3/meowquest"
+Issues = "https://github.com/AndPan3/meowquest/issues"
+
+[tool.setuptools.packages.find]
+include = ["meowquest*"]
+[tool.setuptools.package-data]
+meowquest = ["cats.json"]
