@@ -31,6 +31,8 @@ Meowquest exposes 6 functions:
 | `randomcat()` | None | Prints and returns a random cat. |
 | `allcats()` | None | Summons every cat. |
 
+Surely no hidden function!
+
 ## example
 
 ```python
